@@ -3,11 +3,12 @@
 1. Load the required modules
   ```bash
   module load foss/2021b
+  module easybuild
   ```
 
 2. Clone PETSc
   ```bash
-  cd /projects/academic/CHREST/USERNAME/
+  cd /projects/academic/chrest/USERNAME/
   git clone https://github.com/ajbecerr/petsc.git
   cd petsc
   ```
@@ -21,7 +22,7 @@
 
 4. Clone ABLATE
   ```bash
-  cd /projects/academic/CHREST/USERNAME/
+  cd /projects/academic/chrest/USERNAME/
   git clone https://github.com/ajbecerr/ablate.git
   ```
 
